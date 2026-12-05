@@ -26,18 +26,18 @@ I'm still iffy on the idea of the encoder and its separation from the tokenizer.
 ## Diagram (optional)
 
 ```mermaid
-flowchart TD
-    A["Raw text: 'Tokenization is token-ization!'"] --> B["1. Normalize: Unicode NFC, optionally lowercase"]
-    B --> C["2. Pre-tokenize: regex splits into word-like chunks; leading space sticks to the next word"]
-    C --> D["Group identical chunks and count their frequency"]
-    D --> E["3. UTF-8 bytes: each chunk becomes byte symbols 0-255, so no unknown token"]
-    E --> F{"4. BPE: adjacent pair occurring at least twice?"}
-    F -->|yes| G["Count adjacent pairs, weighted by chunk frequency"]
-    G --> H["Pick the most frequent pair: a, b"]
-    H --> I["Merge a+b into one symbol everywhere"]
-    I --> J["Record the merge rule and a snapshot of every word"]
+flowchart LR
+    A["Raw text:<br/>'Tokenization is token-ization!'"] --> B["1. Normalize:<br/>Unicode NFC,<br/>optional lowercase"]
+    B --> C["2. Pre-tokenize:<br/>regex splits into<br/>word-like chunks"]
+    C --> D["Group duplicate chunks<br/>with frequencies"]
+    D --> E["3. UTF-8 bytes:<br/>byte symbols 0-255,<br/>no unknown token"]
+    E --> F{"4. BPE: pair<br/>occurring at least<br/>twice?"}
+    F -->|yes| G["Count adjacent pairs,<br/>weighted by frequency"]
+    G --> H["Pick most<br/>frequent pair: a, b"]
+    H --> I["Merge a+b<br/>everywhere"]
+    I --> J["Record merge rule<br/>+ word snapshot"]
     J --> F
-    F -->|no| K["5. Final tokens: expand merged words back into original text order"]
-    K --> L["Assign integer IDs to distinct tokens in first-seen order"]
-    L --> M["Token IDs: vocabulary indices ready for embedding lookup"]
+    F -->|no| K["5. Final tokens:<br/>original text order"]
+    K --> L["Assign integer IDs<br/>in first-seen order"]
+    L --> M["Token IDs →<br/>embedding lookup"]
 ```
