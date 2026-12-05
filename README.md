@@ -4,6 +4,7 @@ A knowledge-sharing repo: we read articles, write up notes/discussion, and use M
 
 ## Structure
 
+- `LEARNING_TRACK.md` — the curriculum map, current focus, and tooling/workflow conventions
 - `articles/` — one markdown file per article, using `articles/TEMPLATE.md` as the starting point
 - `diagrams/` — standalone Mermaid diagrams referenced from articles, or explored on their own
 
