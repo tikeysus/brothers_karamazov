@@ -1,27 +1,27 @@
-# Title
+# <Title>
 
 - **Date read:**
 - **Read by:**
 
-## Summary
+# Summary
 
 What's the core claim or finding?
 
-## Discussion
+# Discussion
 
 Notes, questions, disagreements, things it reminded us of.
 
-## Resources
+# Resources
 
 - **Source:** <article link>
 - **Related:** <links to other articles, papers, or repos>
 
-### Visualizations
+## Visualizations
 
 - **Webapp / playground:** <link>
 - **Visualization / animation / video:** <link>
 
-## Diagram (optional)
+# Diagram (optional)
 
 ```mermaid
 flowchart TD

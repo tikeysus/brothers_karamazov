@@ -1,29 +1,31 @@
-# Title
+# From Text to Token IDs: Byte-Pair Encoding Explained
 
 - **Date read:** Friday, December 4th
 - **Read by:** Both
 
-## Summary
+# Summary
 
 What's the core claim or finding?
 
-A systematic way of building a vocabulary of tokens, figuring out why and how tokens are mapped to full words or portions of words. 
+A systematic way of building a vocabulary of tokens, figuring out why and how tokens are mapped to full words or portions of words.
 
-## Discussion
+# Discussion
 
 Notes, questions, disagreements, things it reminded us of.
 
 I'm still iffy on the idea of the encoder and its separation from the tokenizer. Also, numeric token IDs are something that we still need to discuss.
 
-## Resources
+# Resources
 
 - **Source:** https://quiddityml.com/blog/byte-pair-encoding-bpe-explained/
 
-### Visualizations
+## Visualizations
 
 - **Webapp / playground:** https://gmihovics.github.io/bpe-tokenizer/
+- **Notebook:** [tokenization-pipeline.ipynb](tokenization-pipeline.ipynb) — [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tikeysus/brothers_karamazov/blob/main/articles/tokenization-pipeline.ipynb)
+- **Training simulation notebook:** [train-bpe-tokenizer.ipynb](train-bpe-tokenizer.ipynb) — [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tikeysus/brothers_karamazov/blob/main/articles/train-bpe-tokenizer.ipynb)
 
-## Diagram (optional)
+# Diagram (optional)
 
 ```mermaid
 flowchart LR
